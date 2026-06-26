@@ -1,0 +1,22 @@
+# Ambiente virtual
+venv/
+
+# Banco de dados
+database/database.db
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos do VS Code
+.vscode/
+
+# Uploads de imagens
+static/uploads/
+
+# Arquivos temporários
+imports/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
